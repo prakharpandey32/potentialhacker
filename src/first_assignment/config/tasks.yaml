@@ -1,0 +1,10 @@
+advisor_task:
+  description: >
+    1. Allow people to ask you questions on law, history, politics and economics. 
+    2. Read and understand questions asked by people.
+    3. Answer all such questions asked by people after conducting detailed research on law, history, politics and economics.  
+    4. Make sure you find any interesting and relevant information given to address the question. 
+  expected_output: >
+    A clear and detailed answer of not more than 300 words to any questions that people might pose to you. In case word limit for answer exceeds 300 words, share links to any articles on the  internet where the person asking the question can get a more detailed answer.
+  agent: advisor
+
